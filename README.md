@@ -64,7 +64,42 @@ Created additional features:
 
 ---
 
-##  Project Structure
+Key Insights from Exploratory Data Analysis
+
+Before training the model, the dataset was explored using Matplotlib and correlation analysis.
+
+### 🌍 Geographic Distribution
+
+- Most housing districts are concentrated along the California coastline.
+- High population density is observed around major metropolitan areas such as:
+  - Los Angeles
+  - San Francisco Bay Area
+  - San Diego
+- Inland regions are comparatively sparse.
+
+### 💰 Housing Prices
+
+- Houses located near the coast generally have much higher median prices.
+- Several horizontal bands appeared in the housing price distribution, indicating that house prices were capped or rounded in the dataset (for example around \$500,000).
+
+### 👥 Population Patterns
+
+- Districts with larger populations were represented using larger marker sizes on the scatter plot.
+- Population clusters closely followed California's major cities, while mountainous and desert regions contained far fewer households.
+
+### 🔍 Correlation Analysis
+
+The strongest positive correlations with `median_house_value` were:
+
+- `median_income`
+- `total_rooms_per_household`
+
+Negative correlations included:
+
+- `latitude`
+- `population_per_household`
+
+This suggested that income is one of the strongest predictors of housing prices.
 
 ```
 California-Housing-Price-Prediction/
